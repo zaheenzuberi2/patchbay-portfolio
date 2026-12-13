@@ -2556,3 +2556,41 @@ legacy marketing items) froze the Chrome renderer on scroll/open, so it was not
 trimmed; hours still say Open 24 hours Mon-Sat and need Zaheen's real hours.
 Note: a plain "Patchbay" Google search is dominated by the music patchbay
 results, so brand queries should carry "Zaheen Zuberi" or "Islamabad".
+
+## 58. Page speed pass (2026-12-14)
+
+Measured with Lighthouse (mobile, simulated throttling) because the public
+PageSpeed API was out of quota. Baseline on production: home 65, dentists 73,
+voice agents service 83, Voicely case study 82. After: home 80 to 89, the rest
+85 to 94; 16 page templates sampled, 82 to 95. Total bytes per page fell from
+about 600 KiB to about 390 KiB. Full contract suite against production: 104
+pass, 0 fail.
+
+What was wrong, in order of cost:
+- The whole animation library (framer/motion, ~42 KiB gzip) loaded and ran on
+  every page. Now every component uses `m.*` under `MotionProvider`
+  (`LazyMotion`, `strict`), and the features load in a separate chunk after
+  first paint. Do not import `motion` from `motion/react` in a component, only
+  `m`; strict mode will throw.
+- `Reveal` rendered every block hidden from the server, so the hero copy (the
+  LCP on most landing pages) waited for JavaScript. It now renders visible from
+  the server, and below-the-fold blocks are hidden and animated in by writing
+  styles straight onto the element. Do NOT put this back on React state: a
+  state update per block re-rendered 100+ blocks right after hydration and cost
+  about a second of blocking time.
+- The brand intro was a full-screen overlay on every landing page for ~2.3 s
+  and left Lighthouse nothing to measure. It is now CSS only and plays on the
+  home page only; landing anywhere still marks the session as started, so it
+  does not play later. `THEME_INIT_SCRIPT` adds `intro-seen` to <html> for a
+  session that already saw it.
+- `blur-3xl` / `blur-[90px]` on the section and hero glows, and a permanent
+  `filter: blur(0px)` on every revealed block, were removed. The radial
+  gradients already fade out.
+- FAQ items no longer use the animation library (CSS transitions instead).
+
+Not changed, worth knowing: the Three.js wireframe background only loads on
+desktop and is not the cost on mobile. Local simulated LCP is not comparable to
+production (localhost observed paint is 355 to 650 ms but simulates 3+ s), so
+judge LCP on the live site. `next build` here logs "could not load reviews
+... Aborted()" from PGlite during static generation; that is the local
+database, not the code.

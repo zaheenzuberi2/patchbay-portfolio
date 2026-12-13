@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { m, useReducedMotion } from "motion/react";
 import type { ServiceFaq } from "@/lib/services";
 import { SectionGlow } from "./SectionGlow";
 import { SECTION_ACCENTS } from "@/lib/section-theme";
@@ -55,7 +54,6 @@ export function Faq({
   dense?: boolean;
 }) {
   const [open, setOpen] = useState<number | null>(0);
-  const reduced = useReducedMotion();
 
   const hasMatch = items.some((item) => faqMatches(item, filter));
 
@@ -88,26 +86,24 @@ export function Faq({
             return (
               <div key={item.q} className={matched ? "" : "hidden"}>
                 <h3>
-                  <m.button
+                  <button
                     onClick={() => setOpen(expanded ? null : i)}
                     aria-expanded={expanded}
-                    whileTap={reduced ? undefined : { scale: 0.99 }}
-                    className={`flex w-full items-start justify-between text-left ${
+                    className={`flex w-full items-start justify-between text-left transition-transform duration-150 active:scale-[0.99] motion-reduce:transition-none ${
                       dense ? "gap-4 py-4 sm:gap-6 sm:py-5" : "gap-6 py-5"
                     }`}
                   >
                     <span className="text-lg font-medium tracking-[-0.01em] text-paper">
                       {item.q}
                     </span>
-                    <m.span
+                    <span
                       aria-hidden="true"
-                      animate={{ rotate: expanded ? 45 : 0 }}
-                      transition={{ type: "spring", stiffness: 400, damping: 22 }}
-                      className="mt-1 shrink-0 font-mono text-signal"
+                      style={{ transform: expanded ? "rotate(45deg)" : "rotate(0deg)" }}
+                      className="mt-1 shrink-0 font-mono text-signal transition-transform duration-200 ease-out motion-reduce:transition-none"
                     >
                       +
-                    </m.span>
-                  </m.button>
+                    </span>
+                  </button>
                 </h3>
                 <div
                   className="grid transition-[grid-template-rows] duration-300 ease-out"
