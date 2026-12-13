@@ -83,9 +83,17 @@ export function IntroAnimation() {
       <div className="intro-logo flex items-center gap-2.5">
         {/* Plain <img>, not next/image: this overlay unmounts within ~2.5s
             and next/image's responsive-loading machinery is pointless
-            overhead for something shown once and thrown away. */}
+            overhead for something shown once and thrown away. The source is the
+        same 48 px resize the nav requests (about 1 KiB, already cached), not
+        the 196 KiB original. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo-mark.png" alt="" className="h-8 w-8 rounded-full" />
+        <img
+          src="/_next/image?url=%2Flogo-mark.png&w=48&q=75"
+          alt=""
+          width={32}
+          height={32}
+          className="h-8 w-8 rounded-full"
+        />
         <span className="font-mono text-lg tracking-tight text-paper">
           {siteConfig.name.toUpperCase()}
         </span>
