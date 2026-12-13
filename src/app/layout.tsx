@@ -8,6 +8,7 @@ import { StructuredData } from "@/components/StructuredData";
 import { SiteBackgroundMount } from "@/components/three/SiteBackgroundMount";
 import { IntroAnimation } from "@/components/IntroAnimation";
 import { VoiceLauncher } from "@/components/VoiceLauncher";
+import { MotionProvider } from "@/components/MotionProvider";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 const spaceGrotesk = Space_Grotesk({
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-ink text-paper">
@@ -102,7 +104,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           FINISH: unreviewed and undocumented is unfinished; this build ends with
           the finish review, the verdict, and DESIGN.md.
         */}
-        {children}
+        <MotionProvider>{children}</MotionProvider>
         <VoiceLauncher />
         {/* Traffic and Core Web Vitals. Both are no-ops off Vercel and
             cookieless, so no consent banner is required. Until now there was

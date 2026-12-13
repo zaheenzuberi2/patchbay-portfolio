@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { m, AnimatePresence, useReducedMotion } from "motion/react";
 import { getStoredTheme, setStoredTheme, type Theme } from "@/lib/theme";
 
 export function ThemeToggle() {
@@ -36,7 +36,7 @@ export function ThemeToggle() {
       className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line-strong text-paper-dim transition-colors hover:border-signal/60 hover:text-signal"
     >
       <AnimatePresence mode="wait" initial={false}>
-        <motion.span
+        <m.span
           key={isLight ? "sun" : "moon"}
           initial={reduced ? undefined : { rotate: -90, opacity: 0, scale: 0.6 }}
           animate={{ rotate: 0, opacity: 1, scale: 1 }}
@@ -71,7 +71,7 @@ export function ThemeToggle() {
               <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
             </svg>
           )}
-        </motion.span>
+        </m.span>
       </AnimatePresence>
     </button>
   );

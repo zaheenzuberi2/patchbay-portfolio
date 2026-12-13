@@ -7,7 +7,7 @@ export function SectionGlow({ color }: { color: string }) {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute -top-24 right-[-6rem] -z-10 h-[26rem] w-[26rem] rounded-full blur-3xl sm:h-[34rem] sm:w-[34rem]"
+      className="pointer-events-none absolute -top-24 right-[-6rem] -z-10 h-[26rem] w-[26rem] rounded-full sm:h-[34rem] sm:w-[34rem]"
       style={{
         background: `radial-gradient(circle, ${color}2e 0%, ${color}14 45%, transparent 72%)`,
       }}

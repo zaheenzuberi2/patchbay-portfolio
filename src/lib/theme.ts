@@ -13,7 +13,7 @@ export const THEME_STORAGE_KEY = "patchbay_theme";
 // since it is a fixed literal we own, not user input.
 export const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem(${JSON.stringify(
   THEME_STORAGE_KEY,
-)});if(t==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}})();`;
+)});if(t==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}try{if(sessionStorage.getItem("patchbay_intro_shown")==="1"){document.documentElement.classList.add("intro-seen");}}catch(e){}})();`;
 
 export function getStoredTheme(): Theme {
   try {

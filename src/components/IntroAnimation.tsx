@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { usePathname } from "next/navigation";
 import { siteConfig } from "@/lib/site-config";
 
 // One-time brand intro on a fresh session: the signal bars power on, amber
@@ -15,32 +15,36 @@ import { siteConfig } from "@/lib/site-config";
 // naturally does not replay on client-side navigation between pages (layouts
 // persist across route changes in the App Router, only page content swaps).
 // A hard reload or a fresh tab is a new session and plays it again.
+//
+// It is pure CSS (see .intro-* in globals.css), not the animation library:
+// the overlay fades itself out on a CSS timer, so it clears on schedule even
+// while the page is still hydrating, and a returning visitor in the same
+// session never sees it because THEME_INIT_SCRIPT puts `intro-seen` on <html>
+// before the first paint. The effects below only remove the node afterwards.
+//
+// Home page only. A visitor who lands on a service page from search or an ad
+// came for that page, and a full-screen overlay over it for two seconds is
+// two seconds of nothing to read (and it left Lighthouse nothing to measure).
+// Landing anywhere still counts as the session having started, so the intro
+// does not play later when they browse to the home page.
 const SHOWN_SESSION_KEY = "patchbay_intro_shown";
 const BAR_HEIGHTS = [16, 30, 44, 24, 38, 20, 34, 18];
-const AUTO_DISMISS_MS = 1900;
+// Matches the CSS: 1.9s delay plus the 0.45s fade, with a little slack.
+const REMOVE_AFTER_MS = 2500;
 
 export function IntroAnimation() {
-  // Defaults to true so server and first client render agree (same
-  // default-then-effect pattern as Reveal.tsx / SiteBackgroundMount.tsx):
-  // the server cannot know sessionStorage, so both render the overlay's
-  // initial state and only an effect, after hydration, can hide it.
-  const [visible, setVisible] = useState(true);
-  const reduced = useReducedMotion();
+  const pathname = usePathname();
+  const [visible, setVisible] = useState(pathname === "/");
 
-  // useLayoutEffect, not useEffect: it runs before the browser paints, so a
-  // returning visitor within the same session gets setVisible(false) before
-  // the overlay is ever shown on screen, rather than a one-frame flash of it
-  // appearing and immediately disappearing.
   useLayoutEffect(() => {
     let alreadyShown = false;
     try {
       alreadyShown = window.sessionStorage.getItem(SHOWN_SESSION_KEY) === "1";
     } catch {
-      // sessionStorage unavailable (private browsing etc.) — proceed as if
-      // this were a fresh session rather than blocking the intro entirely.
+      // sessionStorage unavailable (private browsing etc.): treat as fresh.
     }
     if (alreadyShown) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect -- default-then-effect hydration pattern, see comment above the state declaration
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- default-then-effect hydration pattern: the server cannot know sessionStorage
       setVisible(false);
       return;
     }
@@ -53,70 +57,39 @@ export function IntroAnimation() {
 
   useEffect(() => {
     if (!visible) return;
-    const timer = window.setTimeout(() => setVisible(false), AUTO_DISMISS_MS);
+    const timer = window.setTimeout(() => setVisible(false), REMOVE_AFTER_MS);
     return () => window.clearTimeout(timer);
   }, [visible]);
 
-  // Purely decorative, unlike Reveal.tsx which reveals real content — under
-  // reduced motion the right answer is to skip it outright, not play it
-  // instantly. `reduced` is null on the server and on the first client
-  // render (Framer Motion's own default-then-effect internally), so this
-  // check only ever removes the overlay on a later re-render, never causes
-  // a hydration mismatch.
-  if (reduced || !visible) return null;
+  if (!visible) return null;
 
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.div
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.45, ease: "easeInOut" }}
-          onClick={() => setVisible(false)}
-          role="presentation"
-          aria-hidden="true"
-          className="fixed inset-0 z-[100] flex cursor-pointer flex-col items-center justify-center gap-6 bg-ink"
-        >
-          <div className="flex items-end gap-1.5">
-            {BAR_HEIGHTS.map((h, i) => (
-              <motion.span
-                key={i}
-                initial={{ scaleY: 0 }}
-                animate={{ scaleY: 1 }}
-                transition={{
-                  delay: 0.15 + i * 0.05,
-                  duration: 0.5,
-                  ease: [0.16, 1, 0.3, 1],
-                }}
-                style={{ height: h, transformOrigin: "bottom" }}
-                className="w-[5px] rounded-full bg-signal"
-              />
-            ))}
-          </div>
+    <div
+      onClick={() => setVisible(false)}
+      role="presentation"
+      aria-hidden="true"
+      className="intro-overlay fixed inset-0 z-[100] flex cursor-pointer flex-col items-center justify-center gap-6 bg-ink"
+    >
+      <div className="flex items-end gap-1.5">
+        {BAR_HEIGHTS.map((h, i) => (
+          <span
+            key={i}
+            style={{ height: h, animationDelay: `${0.15 + i * 0.05}s` }}
+            className="intro-bar w-[5px] rounded-full bg-signal"
+          />
+        ))}
+      </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.85, duration: 0.5, ease: "easeOut" }}
-            className="flex items-center gap-2.5"
-          >
-            {/* Plain <img>, not next/image: this overlay unmounts within
-                ~2s and next/image's responsive-loading machinery is
-                pointless overhead for something shown once and thrown
-                away. logo-mark.png is already an eagerly-fetched priority
-                image via Nav.tsx, so it is warm in cache by the time this
-                paints. */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/logo-mark.png"
-              alt=""
-              className="h-8 w-8 rounded-full"
-            />
-            <span className="font-mono text-lg tracking-tight text-paper">
-              {siteConfig.name.toUpperCase()}
-            </span>
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+      <div className="intro-logo flex items-center gap-2.5">
+        {/* Plain <img>, not next/image: this overlay unmounts within ~2.5s
+            and next/image's responsive-loading machinery is pointless
+            overhead for something shown once and thrown away. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/logo-mark.png" alt="" className="h-8 w-8 rounded-full" />
+        <span className="font-mono text-lg tracking-tight text-paper">
+          {siteConfig.name.toUpperCase()}
+        </span>
+      </div>
+    </div>
   );
 }

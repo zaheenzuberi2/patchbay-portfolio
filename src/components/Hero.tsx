@@ -47,7 +47,7 @@ export function Hero() {
           which never renders the 3D field, still has some ambient motion. */}
       <div
         aria-hidden="true"
-        className="hero-glow pointer-events-none absolute left-1/2 top-[42%] -z-10 h-[24rem] w-[24rem] rounded-full blur-[90px] sm:h-[32rem] sm:w-[32rem] lg:left-[30%] lg:top-1/2"
+        className="hero-glow pointer-events-none absolute left-1/2 top-[42%] -z-10 h-[24rem] w-[24rem] rounded-full sm:h-[32rem] sm:w-[32rem] lg:left-[30%] lg:top-1/2"
         style={{
           background: "radial-gradient(circle, var(--signal) 0%, transparent 70%)",
         }}

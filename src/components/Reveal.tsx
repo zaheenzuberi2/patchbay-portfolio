@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 
 type Variant = "up" | "left" | "right" | "scale" | "blur";
 
@@ -14,6 +14,16 @@ const FROM: Record<Variant, string> = {
   blur: "translateY(14px)",
 };
 
+// The server renders every block fully visible, and nothing here changes that
+// during hydration. That matters twice: content above the fold paints with the
+// HTML instead of waiting for JavaScript (that wait used to be the page's LCP),
+// and it works with scripts off.
+//
+// After hydration, a block that starts below the fold is hidden and then
+// animated in when it scrolls into view. All of that is done by writing styles
+// straight onto the element, not through React state: a page has well over a
+// hundred of these, and a state update per block re-rendered every one of them
+// right after hydration (about a second of blocking time on a phone).
 export function Reveal({
   children,
   delay = 0,
@@ -26,59 +36,47 @@ export function Reveal({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-  // Must default to false (not read from matchMedia in a lazy initializer):
-  // the server always renders `false`, and if the client's first render
-  // read the real value instead, a desktop visitor with the OS preference
-  // on would render `true` on the client while the server rendered `false`,
-  // failing hydration. Read the real value in an effect, after hydration
-  // has already matched the server output once.
-  const [reduced, setReduced] = useState(false);
 
   useEffect(() => {
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- see comment above the state declaration
-    setReduced(motion.matches);
-
     const node = ref.current;
     if (!node) return;
 
-    // Reduced motion still reveals the content, just without the travel.
-    if (motion.matches) {
-      setVisible(true);
-      return;
-    }
+    // Reduced motion: leave it visible, no travel.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    // Already on screen at hydration: leave it painted, do not hide and replay.
+    if (node.getBoundingClientRect().top < window.innerHeight * 0.94) return;
+
+    const style = node.style;
+    style.transitionProperty = "none";
+    style.opacity = "0";
+    style.transform = FROM[variant];
+    if (variant === "blur") style.filter = "blur(10px)";
+    style.willChange = "opacity, transform";
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect();
-        }
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        style.transitionProperty = "opacity, transform, filter";
+        style.transitionDuration = "0.75s";
+        style.transitionTimingFunction = "cubic-bezier(0.16, 1, 0.3, 1)";
+        style.transitionDelay = `${delay}ms`;
+        style.opacity = "1";
+        style.transform = "none";
+        style.filter = "none";
+        window.setTimeout(() => {
+          style.willChange = "auto";
+        }, 750 + delay);
       },
       { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
     );
     observer.observe(node);
     return () => observer.disconnect();
-  }, []);
-
-  const hidden = !visible;
+  }, [delay, variant]);
 
   return (
-    <div
-      ref={ref}
-      className={className}
-      style={{
-        opacity: hidden ? 0 : 1,
-        transform: hidden ? FROM[variant] : "none",
-        filter: hidden && variant === "blur" ? "blur(10px)" : "blur(0px)",
-        transition: reduced
-          ? "none"
-          : "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), filter 0.75s cubic-bezier(0.16, 1, 0.3, 1)",
-        transitionDelay: `${delay}ms`,
-        willChange: hidden ? "opacity, transform" : "auto",
-      }}
-    >
+    <div ref={ref} className={className}>
       {children}
     </div>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { m, useReducedMotion } from "motion/react";
 
 export function FlipCard({
   front,
@@ -16,7 +16,7 @@ export function FlipCard({
   const reduced = useReducedMotion();
 
   return (
-    <motion.div
+    <m.div
       role="button"
       tabIndex={0}
       aria-pressed={flipped}
@@ -64,6 +64,6 @@ export function FlipCard({
           {back}
         </div>
       </div>
-    </motion.div>
+    </m.div>
   );
 }

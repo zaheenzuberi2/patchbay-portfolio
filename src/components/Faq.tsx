@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { m, useReducedMotion } from "motion/react";
 import type { ServiceFaq } from "@/lib/services";
 import { SectionGlow } from "./SectionGlow";
 import { SECTION_ACCENTS } from "@/lib/section-theme";
@@ -88,7 +88,7 @@ export function Faq({
             return (
               <div key={item.q} className={matched ? "" : "hidden"}>
                 <h3>
-                  <motion.button
+                  <m.button
                     onClick={() => setOpen(expanded ? null : i)}
                     aria-expanded={expanded}
                     whileTap={reduced ? undefined : { scale: 0.99 }}
@@ -99,15 +99,15 @@ export function Faq({
                     <span className="text-lg font-medium tracking-[-0.01em] text-paper">
                       {item.q}
                     </span>
-                    <motion.span
+                    <m.span
                       aria-hidden="true"
                       animate={{ rotate: expanded ? 45 : 0 }}
                       transition={{ type: "spring", stiffness: 400, damping: 22 }}
                       className="mt-1 shrink-0 font-mono text-signal"
                     >
                       +
-                    </motion.span>
-                  </motion.button>
+                    </m.span>
+                  </m.button>
                 </h3>
                 <div
                   className="grid transition-[grid-template-rows] duration-300 ease-out"

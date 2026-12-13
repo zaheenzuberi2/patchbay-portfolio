@@ -185,6 +185,45 @@ body {
   animation: hero-glow-pulse 7s ease-in-out infinite;
 }
 
+/* Brand intro overlay (IntroAnimation.tsx). Pure CSS so it runs on schedule
+   even while the page is still hydrating. THEME_INIT_SCRIPT adds .intro-seen
+   to <html> for a session that already saw it. */
+@keyframes intro-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes intro-bar {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes intro-logo {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.intro-overlay {
+  animation: intro-out 0.45s ease-in-out 1.9s forwards;
+}
+.intro-bar {
+  transform-origin: bottom;
+  animation: intro-bar 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.intro-logo {
+  animation: intro-logo 0.5s ease-out 0.85s both;
+}
+.intro-seen .intro-overlay {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-overlay {
+    display: none;
+  }
+}
+
 /* Flip cards — channel strips and milestone cards */
 .flip-card {
   perspective: 1400px;

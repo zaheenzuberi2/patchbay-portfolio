@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { m, AnimatePresence, useReducedMotion } from "motion/react";
 
 // Three phases a candidate strategy moves through before it ever touches a
 // client's live account. This describes the actual process, not a running
@@ -82,7 +82,7 @@ export function AiStrategyLab() {
 
       <div className="relative mt-8 min-h-[280px]">
         <AnimatePresence mode="wait">
-          <motion.div
+          <m.div
             key={phase.key}
             initial={reduced ? undefined : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
@@ -108,7 +108,7 @@ export function AiStrategyLab() {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </m.div>
         </AnimatePresence>
       </div>
 

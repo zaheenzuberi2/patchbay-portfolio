@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { m, AnimatePresence, useReducedMotion } from "motion/react";
 import { whatsappUrl } from "@/lib/site-config";
 import { findFaqAnswer, looksLikeQuestion } from "@/lib/faq-search";
 import { askAssistant, type AssistantTurn } from "@/lib/ask-assistant";
@@ -172,9 +172,9 @@ export function ChatWidget() {
       // (no key configured, rate limited, timed out), fall through to the
       // step-based flow below exactly as before, rather than the question
       // silently vanishing.
-      const history: AssistantTurn[] = messages.map((m) => ({
-        role: m.role === "bot" ? "agent" : "user",
-        text: m.text,
+      const history: AssistantTurn[] = messages.map((msg) => ({
+        role: msg.role === "bot" ? "agent" : "user",
+        text: msg.text,
       }));
       const llmReply = await askAssistant(value, history);
       if (llmReply) {
@@ -253,7 +253,7 @@ export function ChatWidget() {
           open || voiceOpen ? "hidden" : ""
         }`}
       >
-        <motion.button
+        <m.button
           onClick={openWidget}
           aria-label="Open chat"
           initial={reduced ? undefined : { scale: 0, opacity: 0 }}
@@ -278,12 +278,12 @@ export function ChatWidget() {
           >
             <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
           </svg>
-        </motion.button>
+        </m.button>
       </div>
 
       <AnimatePresence>
         {open && (
-          <motion.div
+          <m.div
             initial={reduced ? undefined : { opacity: 0, scale: 0.92, y: 16 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={reduced ? undefined : { opacity: 0, scale: 0.94, y: 10 }}
@@ -300,7 +300,7 @@ export function ChatWidget() {
                   Front desk
                 </p>
               </div>
-              <motion.button
+              <m.button
                 onClick={() => setOpen(false)}
                 aria-label="Close chat"
                 whileHover={reduced ? undefined : { rotate: 90 }}
@@ -318,33 +318,33 @@ export function ChatWidget() {
                 >
                   <path d="M18 6 6 18M6 6l12 12" />
                 </svg>
-              </motion.button>
+              </m.button>
             </div>
 
             <div
               ref={scrollRef}
               className="flex-1 space-y-3 overflow-y-auto px-4 py-4"
             >
-              {messages.map((m, i) => (
-                <motion.div
+              {messages.map((msg, i) => (
+                <m.div
                   key={i}
                   initial={reduced ? undefined : { opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.28, ease: "easeOut" }}
                   className={`max-w-[85%] rounded-xl px-3 py-2 text-sm leading-relaxed ${
-                    m.role === "bot"
+                    msg.role === "bot"
                       ? "bg-ink-3 text-paper"
                       : "ml-auto bg-signal text-ink"
                   }`}
                 >
-                  {m.text}
-                </motion.div>
+                  {msg.text}
+                </m.div>
               ))}
 
               {step === "interest" && (
                 <div className="flex flex-wrap gap-2 pt-1">
                   {INTERESTS.map((option) => (
-                    <motion.button
+                    <m.button
                       key={option}
                       onClick={() => chooseInterest(option)}
                       whileHover={reduced ? undefined : { scale: 1.04 }}
@@ -352,7 +352,7 @@ export function ChatWidget() {
                       className="rounded-full border border-line-strong px-3 py-1.5 font-mono text-xs sm:text-[11px] text-paper-dim transition-colors hover:border-signal/60 hover:text-signal"
                     >
                       {option}
-                    </motion.button>
+                    </m.button>
                   ))}
                 </div>
               )}
@@ -360,7 +360,7 @@ export function ChatWidget() {
               {step === "budget" && (
                 <div className="flex flex-wrap gap-2 pt-1">
                   {BUDGETS.map((option) => (
-                    <motion.button
+                    <m.button
                       key={option}
                       onClick={() => chooseBudget(option)}
                       whileHover={reduced ? undefined : { scale: 1.04 }}
@@ -368,13 +368,13 @@ export function ChatWidget() {
                       className="rounded-full border border-line-strong px-3 py-1.5 font-mono text-xs sm:text-[11px] text-paper-dim transition-colors hover:border-signal/60 hover:text-signal"
                     >
                       {option}
-                    </motion.button>
+                    </m.button>
                   ))}
                 </div>
               )}
 
               {step === "done" && (
-                <motion.a
+                <m.a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noreferrer"
@@ -385,7 +385,7 @@ export function ChatWidget() {
                   className="mt-1 inline-block rounded-full bg-[#25D366] px-4 py-2 font-mono text-xs uppercase tracking-[0.1em] text-white"
                 >
                   Message on WhatsApp
-                </motion.a>
+                </m.a>
               )}
             </div>
 
@@ -432,7 +432,7 @@ export function ChatWidget() {
                     Skip
                   </button>
                 )}
-                <motion.button
+                <m.button
                   type="submit"
                   aria-label="Send"
                   whileHover={reduced ? undefined : { scale: 1.08 }}
@@ -446,10 +446,10 @@ export function ChatWidget() {
                   >
                     <path d="m3 12 18-9-4.5 9L21 21 3 12Z" />
                   </svg>
-                </motion.button>
+                </m.button>
               </form>
             )}
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </>

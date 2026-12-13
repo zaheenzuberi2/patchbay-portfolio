@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { m, useReducedMotion } from "motion/react";
 
 // A preview of the monitoring panel a client's own account gets wired into,
 // not a real feed. Every value is deliberately a placeholder rather than a
@@ -44,9 +44,9 @@ export function SystemDashboard() {
       </div>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {METRICS.map((m, i) => (
-          <motion.div
-            key={m.label}
+        {METRICS.map((metric, i) => (
+          <m.div
+            key={metric.label}
             initial={reduced ? undefined : { opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-40px" }}
@@ -54,15 +54,15 @@ export function SystemDashboard() {
             className="rounded-xl border border-line p-4"
           >
             <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-paper-dim">
-              {m.label}
+              {metric.label}
             </p>
             <p className="mt-2 text-lg font-medium tracking-[-0.01em] text-paper">
-              {m.value}
+              {metric.value}
             </p>
             <p className="mt-1 text-xs leading-relaxed text-paper-dim">
-              {m.hint}
+              {metric.hint}
             </p>
-          </motion.div>
+          </m.div>
         ))}
       </div>
 
