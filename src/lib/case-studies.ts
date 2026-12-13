@@ -41,10 +41,10 @@ export const caseStudies: CaseStudy[] = [
     name: "Voicely",
     kind: "Own product",
     status: "LIVE",
-    h1: "A voice platform that started as text to speech for Urdu and Hindi and now covers cloning, transcription and AI receptionists",
-    metaTitle: "Voicely Case Study | AI Text to Speech, Voice Cloning & AI Receptionist",
+    h1: "A voice platform that started as text to speech for Urdu and Hindi and now covers cloning, transcription, AI receptionists and AI calling agents",
+    metaTitle: "Voicely Case Study | Free AI Text to Speech for Urdu & Hindi, Voice Cloning & AI Calling Agents",
     metaDescription:
-      "How Voicely (tryvoicely.com) grew from a free Urdu and Hindi text-to-speech tool into a voice platform with an API, voice cloning, speech to text and an AI receptionist, built end to end by Zaheen Zuberi.",
+      "How Voicely (tryvoicely.com) grew from a free Urdu and Hindi text-to-speech tool into a voice platform with an API, voice cloning, speech to text, an AI receptionist and AI calling agents, built end to end by Zaheen Zuberi.",
     keywords: [
       "Voicely case study",
       "Urdu text to speech tool",
@@ -57,14 +57,16 @@ export const caseStudies: CaseStudy[] = [
       "AI voice cloning",
       "speech to text transcription",
       "AI receptionist for website and phone",
+      "AI calling agent",
+      "AI phone agent SIP",
       "voice AI platform",
     ],
     liveUrl: "https://tryvoicely.com",
     liveLabel: "tryvoicely.com",
     intro:
-      "Most text-to-speech tools treat Urdu and Hindi as an English feature bolted on afterward: wrong script, flattened intonation, or missing entirely. Voicely was built the other way around, with South Asian languages as the actual target. It has since grown past the original tool into a small voice platform: a studio, an API, voice cloning, transcription and an AI receptionist.",
+      "Most text-to-speech tools treat Urdu and Hindi as an English feature bolted on afterward: wrong script, flattened intonation, or missing entirely. Voicely was built the other way around, with South Asian languages as the actual target. It has since grown past the original tool into a small voice platform: a studio, an API, voice cloning, transcription, an AI receptionist and AI calling agents.",
     problem:
-      "South Asian creators publishing daily voiceovers, reels, and narration had two bad options: pay for an enterprise TTS API with no Urdu Nastaliq or Hindi Devanagari support worth using, or record everything themselves. Nothing free and fast existed that handled Urdu and Hindi properly, so most creators either skipped voiceover entirely or shipped audio that sounded obviously foreign to the language. Once creators had the voice, they kept asking for the next step: their own voice, transcripts of their recordings, and a way for the same voice to answer a business's calls.",
+      "South Asian creators publishing daily voiceovers, reels, and narration had two bad options: pay for an enterprise TTS API with no Urdu Nastaliq or Hindi Devanagari support worth using, or record everything themselves. Nothing free and fast existed that handled Urdu and Hindi properly, so most creators either skipped voiceover entirely or shipped audio that sounded obviously foreign to the language. Once creators had the voice, they kept asking for the next step: their own voice, transcripts of their recordings, and a way for the same voice to answer and place a business's calls.",
     approach: [
       {
         title: "Started on neural voices, not a generic API wrapper",
@@ -83,6 +85,10 @@ export const caseStudies: CaseStudy[] = [
         body: "A self-serve text-to-speech API offers buffered HTTP, streaming and WebSocket, with API keys and spending controls. On top of it sits an AI receptionist that answers on a business's website and on its own phone line, plus a connector for n8n and an Android app that shares credits with the web studio.",
       },
       {
+        title: "AI calling agents on the web and on a phone line",
+        body: "A web calling agent lets visitors talk to a trained agent from a browser on a verified website. A SIP and phone option connects an agent to a business's own SIP trunk or PBX, with a daily spending limit, call history and signed webhooks. Voicely does not sell phone numbers: the business brings its own line.",
+      },
+      {
         title: "Pay as you go, not a subscription",
         body: "Credits are bought in one-time packs that do not expire, with shorter 30-day passes as a cheaper option. International customers pay by card and Pakistani customers by local transfer. The aim is the same as the first version: a creator should never need a subscription just to voice one script.",
       },
@@ -92,13 +98,14 @@ export const caseStudies: CaseStudy[] = [
       "130+ languages stated across the studio and API, with Urdu (Nastaliq) and Hindi (Devanagari & Hinglish) as the founding focus rather than an add-on",
       "Voice cloning and speech to speech conversion built around the user's own voice and spoken consent",
       "An AI receptionist that answers on a business's website and its own phone line, with English, Hindi and Urdu greetings",
+      "AI calling agents: a browser-based web calling agent, and a SIP option that connects an agent to a business's own phone line or PBX",
       "An n8n integration and an Android app on the same credits as the web studio",
       "Real, unedited user reviews visible on the live site from creators who have actually used it",
       "Running in production at tryvoicely.com under Voicely Studio, Islamabad",
     ],
-    stack: ["Next.js", "Voice AI", "Text to Speech API", "Voice Cloning", "Speech to Text", "TypeScript"],
+    stack: ["Next.js", "Voice AI", "Text to Speech API", "Voice Cloning", "Speech to Text", "Calling Agents", "TypeScript"],
     goodFor:
-      "Creators, editors, and small studios who need a fast Urdu, Hindi, or English voiceover, and businesses that want a cloned or custom voice, transcripts, or an AI receptionist on their website and phone line.",
+      "Creators, editors, and small studios who need a fast Urdu, Hindi, or English voiceover, and businesses that want a cloned or custom voice, transcripts, an AI receptionist on their website and phone line, or an AI calling agent connected to their own phone system.",
     relatedServices: ["ai-voice-agents", "web-development"],
   },
   {

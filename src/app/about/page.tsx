@@ -189,8 +189,9 @@ export default function AboutPage() {
               <p>
                 He taught himself to build software and has shipped real,
                 working products: Voicely (tryvoicely.com), a voice
-                platform with text to speech, voice cloning, transcription and an
-                AI receptionist, started for Urdu and Hindi creators; PakEngine
+                platform with text to speech, voice cloning, transcription, an AI
+                receptionist and AI calling agents, started for Urdu and Hindi
+                creators; PakEngine
                 Rent Ledger (pakengine.com), offline-first software for
                 Pakistani rent-a-car showrooms; client work including Lex
                 Justitia, AB Juris, and AD Real Estate; and Patchbay itself.
