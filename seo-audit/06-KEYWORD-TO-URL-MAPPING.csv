@@ -1,0 +1,17 @@
+url,primary_cluster,intent,conversion_goal,status
+/,brand + overview,navigational,contact form,Retain
+/services/ai-voice-agents,voice agents PK/global,commercial,contact,Retain
+/ai-receptionist-for,voice agents US hub,commercial,contact,Retain
+/ai-receptionist-for/[niche] (28),voice agents by vertical,commercial,contact,Retain; internal links improved 2026-12-17
+/ai-voice-agent-real-estate,voice agents real estate,commercial,contact,Retain
+/uae, /uae/dubai, /uae/abu-dhabi,voice agents and chatbots UAE,commercial,contact,Retain
+/services/ai-chatbots,chatbots and WhatsApp,commercial,contact,Retain
+/services/business-automation,automation,commercial,contact,Retain
+/services/web-development,web dev,commercial,contact,Retain
+/services/software-development,custom software,commercial,contact,Retain
+/services/custom-bots,custom bots,commercial,contact,Retain
+/services/marketing-and-social,marketing,commercial,contact,Retain
+/hire-nextjs-developer-pakistan,Next.js hire,transactional,contact,Retain
+/trading-bots,trading bots,commercial,contact,Retain
+/blog/*,informational support,informational,internal link to service,Retain; no new niche or city pages (standing decision)
+/work/*,proof,commercial investigation,contact,Retain

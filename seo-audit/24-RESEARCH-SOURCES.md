@@ -1,0 +1,2 @@
+# Sources (accessed 2026-12-17)
+Live crawl of https://zaheenzuberi.com (sitemap, 76 URLs); HANDOFF.md sections 51, 54, 57 (Search Console, Business Profile); web searches for "AI automation agency Islamabad", "AI voice agent development agency Pakistan", "n8n automation services agency Pakistan", "AI receptionist for small business Vapi Retell developer hire". Directory profiles on Clutch, DesignRush, Sortlist, Upwork, Fiverr and Contra are self-reported and not verified.
