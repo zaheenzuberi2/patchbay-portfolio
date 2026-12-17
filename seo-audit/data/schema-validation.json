@@ -1,0 +1,880 @@
+[
+ {
+  "url": "https://zaheenzuberi.com",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "ItemList",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/about",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "AboutPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/ai-voice-agents",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/ai-chatbots",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/business-automation",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/web-development",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/marketing-and-social",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/software-development",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/services/custom-bots",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service/Product",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/tryvoicely",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/pakengine",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/ad-real-estate",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/lex-justitia",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/ab-juris",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/mezmenu",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/ours",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/construction-lead-calling",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/work/habro-estate",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CreativeWork",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/pricing",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/process",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/ai-voice-agents",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/ai-chatbots",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/business-automation",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/web-development",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/marketing-and-social",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/working-together",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/technical-and-security",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/hiring-remotely",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/faq/islamabad",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/hire-nextjs-developer-pakistan",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-agency-vs-traditional-marketing-agency",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-voice-agent-real-estate",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CollectionPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/dentists",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/medical-clinics",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/med-spas",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/chiropractors",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/physical-therapy",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/veterinarians",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/mental-health-practices",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/home-care-agencies",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/plumbers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/hvac",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/electricians",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/roofers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/pest-control",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/cleaning-services",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/landscaping",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/solar-installers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/movers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/auto-repair",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/law-firms",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/personal-injury-lawyers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/immigration-lawyers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/accountants",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/insurance-agencies",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/mortgage-brokers",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/property-management",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/car-dealerships",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/restaurants",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/ai-receptionist-for/salons",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/uae",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "CollectionPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/uae/dubai",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/uae/abu-dhabi",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Service",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/missed-call-calculator",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebApplication",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/trading-bots",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "Service",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/international-clients",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "WebPage",
+   "FAQPage",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "ItemList",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/ai-voice-agent-vs-answering-service",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/n8n-vs-zapier-pakistan",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/website-cost-pakistan-explained",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/chatbot-development-cost-pakistan",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/custom-software-vs-off-the-shelf-saas",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ },
+ {
+  "url": "https://zaheenzuberi.com/blog/seo-results-tryvoicely-case-study",
+  "types": [
+   "Person",
+   "ProfessionalService/LocalBusiness",
+   "WebSite",
+   "Article",
+   "BreadcrumbList"
+  ],
+  "errs": []
+ }
+]

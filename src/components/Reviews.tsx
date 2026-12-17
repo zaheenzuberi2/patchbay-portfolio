@@ -44,6 +44,7 @@ export async function Reviews() {
                   <div>
                     <div
                       className="flex gap-1"
+                      role="img"
                       aria-label={`${review.rating} out of 5`}
                     >
                       {Array.from({ length: 5 }).map((_, dot) => (

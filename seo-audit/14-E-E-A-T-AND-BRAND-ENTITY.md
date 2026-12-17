@@ -1,0 +1,2 @@
+# E-E-A-T and entity
+Person and business are linked both ways (worksFor, founder) with consistent title and name across schema, About, GitHub, LinkedIn and Google profile. Case studies with live links (Voicely, Habro Estate, AB Juris, others). Gaps that cannot be filled with code: no client reviews on the site (table empty by design), no third-party editorial mentions, no verified certifications. Claims not substantiated are not on the site. Action: collect written client reviews with permission and add them through admin; they then appear in schema automatically.

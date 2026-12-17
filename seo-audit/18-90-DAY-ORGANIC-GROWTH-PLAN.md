@@ -1,0 +1,2 @@
+# 90-day plan and checkpoints
+Metrics: impressions, clicks, CTR, average position, indexed pages, branded vs non-branded, leads from /api/leads with source, Bing referrals, AI referrals. Baseline 14 Nov: 10 clicks, 435 impressions, position 26.6 (28 days). Day 30: indexing of the three late pages, Bing Places live, profile completion. Day 60: first deep-linked client backlinks, article from real work. Day 90: decide which niche and UAE pages to deepen. Technical changes are measurable at once; ranking and leads depend on recrawling and authority, and no growth is promised.

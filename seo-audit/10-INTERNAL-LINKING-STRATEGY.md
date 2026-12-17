@@ -1,0 +1,2 @@
+# Internal linking
+After the 2026-12-17 fix every page has at least 2 inbound links in the crawl (minimum was 1). Hub and spoke is in place: services -> case studies and FAQs; /ai-receptionist-for hub -> 28 niches with related-industry links; /uae hub -> Dubai and Abu Dhabi; footer links the calculator, real estate page and previously orphaned pages (HANDOFF 54). No broken internal links were found in the crawl. Next: link new blog posts to one service and one case study when written.

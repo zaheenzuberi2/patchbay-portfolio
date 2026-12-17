@@ -1,0 +1,2 @@
+# Content gaps
+FAQ audit (seo-audit/scripts/faq-audit.mjs): 216 questions on 11 pages, 0 exact duplicates, 0 near duplicates (Jaccard >= 0.8). 34 answers are under 25 words; sampled, they are direct yes or no answers (for example "Do you sign an NDA") and are fine as short answers, not thin pages. Gaps: only 5 articles. Candidate pieces must come from real work: voice agent testing and reliability, how an inventory-reading voice assistant works (Habro Estate), n8n failure handling. No articles were generated in bulk.
