@@ -2,7 +2,7 @@
  {
   "url": "https://zaheenzuberi.com",
   "status": 200,
-  "ms": 161,
+  "ms": 151,
   "title": "Zaheen Zuberi | Patchbay: AI Automation &amp; Web Dev, Islamabad",
   "description": "Software developer led team in Islamabad building AI voice agents, chatbots, automation, and full-stack websites. See the work, get in touch.",
   "canonical": "https://zaheenzuberi.com",
@@ -41,7 +41,7 @@
  {
   "url": "https://zaheenzuberi.com/services",
   "status": 200,
-  "ms": 791,
+  "ms": 1022,
   "title": "AI, Software &amp; Web Development Services | Patchbay",
   "description": "AI voice agents, chatbots, business automation, custom software, full-stack websites, and social media management. Built end to end by Zaheen Zuberi in Islamabad.",
   "canonical": "https://zaheenzuberi.com/services",
@@ -80,7 +80,7 @@
  {
   "url": "https://zaheenzuberi.com/about",
   "status": 200,
-  "ms": 541,
+  "ms": 803,
   "title": "About Patchbay &amp; Zaheen Zuberi | Patchbay",
   "description": "Patchbay is an AI automation and web development agency in Islamabad, run by Zaheen Zuberi and a team of specialists. Who we are, what we build, and how a project runs.",
   "canonical": "https://zaheenzuberi.com/about",
@@ -119,7 +119,7 @@
  {
   "url": "https://zaheenzuberi.com/faq",
   "status": 200,
-  "ms": 538,
+  "ms": 803,
   "title": "FAQ: 216 Answers on AI, Web &amp; Social | Patchbay",
   "description": "Search 216 answers on AI voice agents, chatbots, automation, web development, pricing, and working with Zaheen Zuberi&#x27;s team in Islamabad.",
   "canonical": "https://zaheenzuberi.com/faq",
@@ -157,7 +157,7 @@
  {
   "url": "https://zaheenzuberi.com/services/ai-voice-agents",
   "status": 200,
-  "ms": 605,
+  "ms": 559,
   "title": "AI Voice Agent Development | Receptionist | Patchbay",
   "description": "AI voice agents that answer calls, qualify callers, and book appointments automatically. Built end to end by Zaheen Zuberi. Get in touch today.",
   "canonical": "https://zaheenzuberi.com/services/ai-voice-agents",
@@ -200,7 +200,7 @@
  {
   "url": "https://zaheenzuberi.com/services/ai-chatbots",
   "status": 200,
-  "ms": 560,
+  "ms": 576,
   "title": "AI Chatbot Development | WhatsApp &amp; Web | Patchbay",
   "description": "Custom AI chatbots for websites, WhatsApp, and Instagram, trained on your content, qualifying leads around the clock. See how it works.",
   "canonical": "https://zaheenzuberi.com/services/ai-chatbots",
@@ -243,7 +243,7 @@
  {
   "url": "https://zaheenzuberi.com/services/business-automation",
   "status": 200,
-  "ms": 879,
+  "ms": 779,
   "title": "Business Process Automation | n8n, Zapier | Patchbay",
   "description": "Workflow automation that connects your CRM, calendar, forms, and invoicing so nothing needs manual re-entry. n8n, Zapier, Make, and custom API integrations.",
   "canonical": "https://zaheenzuberi.com/services/business-automation",
@@ -286,7 +286,7 @@
  {
   "url": "https://zaheenzuberi.com/services/web-development",
   "status": 200,
-  "ms": 807,
+  "ms": 783,
   "title": "Website Development in Islamabad | Full-Stack Web Developer | Patchbay",
   "description": "Full-stack websites built end to end by Zaheen Zuberi: Next.js, TypeScript, real SEO, real speed, no page-builder bloat. View recent projects.",
   "canonical": "https://zaheenzuberi.com/services/web-development",
@@ -329,7 +329,7 @@
  {
   "url": "https://zaheenzuberi.com/services/marketing-and-social",
   "status": 200,
-  "ms": 578,
+  "ms": 613,
   "title": "Social Media Management | Islamabad | Patchbay",
   "description": "Brand, content, and daily social media management, plus the reporting most agencies skip. Run end to end by one accountable team. Start today.",
   "canonical": "https://zaheenzuberi.com/services/marketing-and-social",
@@ -372,7 +372,7 @@
  {
   "url": "https://zaheenzuberi.com/services/software-development",
   "status": 200,
-  "ms": 554,
+  "ms": 792,
   "title": "Custom Software Development | Islamabad | Patchbay",
   "description": "Custom business software, internal tools, and SaaS products built end to end by Zaheen Zuberi. Not a templated app guessing at your workflow. Get a quote today.",
   "canonical": "https://zaheenzuberi.com/services/software-development",
@@ -415,7 +415,7 @@
  {
   "url": "https://zaheenzuberi.com/services/custom-bots",
   "status": 200,
-  "ms": 585,
+  "ms": 550,
   "title": "Custom Bot Development | Discord, Telegram, Auto-Fill | Patchbay",
   "description": "Custom bots for Discord, Telegram, Slack, and the web: moderation, alerts, scraping, auto-fill and form automation, built end to end by Zaheen Zuberi. Not a locked-down template.",
   "canonical": "https://zaheenzuberi.com/services/custom-bots",
@@ -458,7 +458,7 @@
  {
   "url": "https://zaheenzuberi.com/work/tryvoicely",
   "status": 200,
-  "ms": 578,
+  "ms": 562,
   "title": "Voicely Case Study | Free AI Text to Speech for Urdu &amp; Hindi, Voice Cloning &amp; AI Calling Agents | Patchbay",
   "description": "How Voicely (tryvoicely.com) grew from a free Urdu and Hindi text-to-speech tool into a voice platform with an API, voice cloning, speech to text, an AI receptionist and AI calling agents, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/tryvoicely",
@@ -498,7 +498,7 @@
  {
   "url": "https://zaheenzuberi.com/work/pakengine",
   "status": 200,
-  "ms": 522,
+  "ms": 545,
   "title": "PakEngine Case Study | Rent-a-Car Software for Pakistan | Patchbay",
   "description": "How PakEngine Rent Ledger (pakengine.com) replaced the paper register for Pakistani rent-a-car showrooms with an offline-first PWA, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/pakengine",
@@ -538,7 +538,7 @@
  {
   "url": "https://zaheenzuberi.com/work/ad-real-estate",
   "status": 200,
-  "ms": 547,
+  "ms": 750,
   "title": "AD Real Estate Case Study | Real Estate Website Rebuild, Islamabad | Patchbay",
   "description": "How AD Real Estate (adrealestate.pk), a DHA Islamabad property advisory, went from a non-functional HTML prototype to a full Next.js and Sanity CMS website, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/ad-real-estate",
@@ -578,7 +578,7 @@
  {
   "url": "https://zaheenzuberi.com/work/lex-justitia",
   "status": 200,
-  "ms": 589,
+  "ms": 597,
   "title": "Lex Justitia: Law Firm Website, Islamabad | Patchbay",
   "description": "Full-stack website for Lex Justitia, an Islamabad law practice: multilingual intake and secure consultation booking, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/lex-justitia",
@@ -618,7 +618,7 @@
  {
   "url": "https://zaheenzuberi.com/work/ab-juris",
   "status": 200,
-  "ms": 571,
+  "ms": 628,
   "title": "AB Juris: Law Firm Website, Islamabad | Patchbay",
   "description": "Full-stack website for AB Juris, an Islamabad law firm: eight practice areas, case-record stats, and consultation scheduling, built by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/ab-juris",
@@ -658,7 +658,7 @@
  {
   "url": "https://zaheenzuberi.com/work/mezmenu",
   "status": 200,
-  "ms": 562,
+  "ms": 552,
   "title": "MezMenu Case Study | QR Menu Software for Restaurants | Patchbay",
   "description": "How MezMenu became QR-menu software for Pakistani restaurants, letting an owner edit prices from their phone while diners order straight to WhatsApp, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/mezmenu",
@@ -698,7 +698,7 @@
  {
   "url": "https://zaheenzuberi.com/work/ours",
   "status": 200,
-  "ms": 592,
+  "ms": 560,
   "title": "Ours Case Study | Website Builder for Couples | Patchbay",
   "description": "How Ours became a website builder for couples: a shareable love-story timeline or wedding site, plus free relationship games, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/ours",
@@ -738,7 +738,7 @@
  {
   "url": "https://zaheenzuberi.com/work/construction-lead-calling",
   "status": 200,
-  "ms": 614,
+  "ms": 574,
   "title": "Construction &amp; Real Estate Lead-Calling Case Study | AI Voice Agent | Patchbay",
   "description": "How an AI voice agent now calls inbound leads for a construction and real estate firm, qualifies them, and books the appointment directly, built end to end by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/construction-lead-calling",
@@ -778,7 +778,7 @@
  {
   "url": "https://zaheenzuberi.com/work/habro-estate",
   "status": 200,
-  "ms": 651,
+  "ms": 1108,
   "title": "Habro Estate Case Study | Real Estate Website &amp; AI Voice Assistant, Islamabad | Patchbay",
   "description": "How Habro Real Estate &amp; Builders (habroestate.com), a DHA Islamabad plot dealer, got a fast Next.js website with live plot inventory, SEO-ready listing pages and an AI voice assistant in English and Urdu, built by Zaheen Zuberi.",
   "canonical": "https://zaheenzuberi.com/work/habro-estate",
@@ -818,7 +818,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/pricing",
   "status": 200,
-  "ms": 606,
+  "ms": 550,
   "title": "How Much Do AI Agents &amp; Websites Cost? | Patchbay",
   "description": "What a chatbot, voice agent, or full website actually costs, what drives the number up or down, and what you keep paying for after launch.",
   "canonical": "https://zaheenzuberi.com/faq/pricing",
@@ -859,7 +859,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/process",
   "status": 200,
-  "ms": 559,
+  "ms": 581,
   "title": "How a Build Works: Process &amp; Timelines | Patchbay",
   "description": "What happens between the first message and a finished build: scoping, timelines, revisions, handover, and who you are actually talking to.",
   "canonical": "https://zaheenzuberi.com/faq/process",
@@ -900,7 +900,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/ai-voice-agents",
   "status": 200,
-  "ms": 546,
+  "ms": 550,
   "title": "AI Voice Agent FAQs: Cost, Setup, Calls | Patchbay",
   "description": "How AI voice agents handle real calls: what they can answer, how they transfer to a human, what they cost to run, and how long setup takes.",
   "canonical": "https://zaheenzuberi.com/faq/ai-voice-agents",
@@ -941,7 +941,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/ai-chatbots",
   "status": 200,
-  "ms": 564,
+  "ms": 543,
   "title": "AI Chatbot FAQs: WhatsApp, Web, Training | Patchbay",
   "description": "How a custom AI chatbot gets trained on your content, where it can run, what it does with a question it cannot answer, and what it costs.",
   "canonical": "https://zaheenzuberi.com/faq/ai-chatbots",
@@ -982,7 +982,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/business-automation",
   "status": 200,
-  "ms": 1099,
+  "ms": 548,
   "title": "Business Automation FAQs: n8n &amp; Zapier | Patchbay",
   "description": "Which parts of a business are worth automating, what connects to what, what happens when a workflow breaks, and who owns it afterward.",
   "canonical": "https://zaheenzuberi.com/faq/business-automation",
@@ -1023,7 +1023,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/web-development",
   "status": 200,
-  "ms": 569,
+  "ms": 555,
   "title": "Web Development FAQs: Stack, SEO, Speed | Patchbay",
   "description": "What gets built, on what stack, how long it takes, who owns the code, and why a hand-built site beats a page builder on speed and SEO.",
   "canonical": "https://zaheenzuberi.com/faq/web-development",
@@ -1064,7 +1064,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/marketing-and-social",
   "status": 200,
-  "ms": 578,
+  "ms": 555,
   "title": "Social Media &amp; Content FAQs | Patchbay",
   "description": "How daily social management works, who writes and designs the content, what reporting you get, and what results are realistic to expect.",
   "canonical": "https://zaheenzuberi.com/faq/marketing-and-social",
@@ -1105,7 +1105,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/working-together",
   "status": 200,
-  "ms": 559,
+  "ms": 558,
   "title": "Working With Us: Team, Trust, Ownership | Patchbay",
   "description": "Who is on the team, who you actually deal with, what happens if someone leaves mid-project, and what you own when the work is finished.",
   "canonical": "https://zaheenzuberi.com/faq/working-together",
@@ -1146,7 +1146,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/technical-and-security",
   "status": 200,
-  "ms": 544,
+  "ms": 513,
   "title": "Technical FAQs: Data, Security, Hosting | Patchbay",
   "description": "Where your data lives, who can see it, how hosting and backups work, and what happens to an AI agent&#x27;s conversation history.",
   "canonical": "https://zaheenzuberi.com/faq/technical-and-security",
@@ -1187,7 +1187,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/hiring-remotely",
   "status": 200,
-  "ms": 556,
+  "ms": 540,
   "title": "Hiring a Remote Team in Pakistan: FAQs | Patchbay",
   "description": "Working with a Pakistan-based team from the UK, US, or Gulf: time zones, contracts, payment, communication, and how the work gets checked.",
   "canonical": "https://zaheenzuberi.com/faq/hiring-remotely",
@@ -1228,7 +1228,7 @@
  {
   "url": "https://zaheenzuberi.com/faq/islamabad",
   "status": 200,
-  "ms": 542,
+  "ms": 560,
   "title": "AI &amp; Web Services in Islamabad: FAQs | Patchbay",
   "description": "Working with an Islamabad-based team: meeting in person, local businesses served, payment in PKR, and support for Urdu speaking customers.",
   "canonical": "https://zaheenzuberi.com/faq/islamabad",
@@ -1269,7 +1269,7 @@
  {
   "url": "https://zaheenzuberi.com/hire-nextjs-developer-pakistan",
   "status": 200,
-  "ms": 542,
+  "ms": 561,
   "title": "Hire a Next.js Developer in Pakistan | Patchbay",
   "description": "A Next.js developer who builds the full stack: frontend, backend, and database, not just pages. Real live projects, based in Islamabad, working with clients worldwide.",
   "canonical": "https://zaheenzuberi.com/hire-nextjs-developer-pakistan",
@@ -1311,7 +1311,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-agency-vs-traditional-marketing-agency",
   "status": 200,
-  "ms": 583,
+  "ms": 533,
   "title": "AI Agency vs Traditional Marketing Agency | Patchbay",
   "description": "What actually changes when the marketing team also builds the AI and dev work, instead of subcontracting it: one accountable team versus an account manager coordinating separate vendors.",
   "canonical": "https://zaheenzuberi.com/ai-agency-vs-traditional-marketing-agency",
@@ -1353,7 +1353,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-voice-agent-real-estate",
   "status": 200,
-  "ms": 548,
+  "ms": 545,
   "title": "AI Voice Agents for Real Estate Agencies | Patchbay",
   "description": "An AI voice agent that answers property inquiries around the clock, qualifies callers by budget and area, and books viewings. A missed call is a lost lead.",
   "canonical": "https://zaheenzuberi.com/ai-voice-agent-real-estate",
@@ -1395,7 +1395,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for",
   "status": 200,
-  "ms": 597,
+  "ms": 605,
   "title": "AI Receptionists &amp; Voice Agents by Industry | Patchbay",
   "description": "AI receptionists, voice agents, and calling agents for businesses that live on the phone: healthcare, home services, law, finance, and local. Pick your industry.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for",
@@ -1434,7 +1434,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/dentists",
   "status": 200,
-  "ms": 578,
+  "ms": 358,
   "title": "AI Receptionist for Dentists | Voice Agent | Patchbay",
   "description": "An AI receptionist for dental practices that answers every call, books new-patient and recall appointments, and handles emergency triage rules. Built end to end.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/dentists",
@@ -1476,7 +1476,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/medical-clinics",
   "status": 200,
-  "ms": 637,
+  "ms": 516,
   "title": "AI Receptionist for Medical Clinics | Patchbay",
   "description": "A voice agent for clinics and primary care offices that answers calls, books and reschedules visits, and escalates urgent symptoms by your rules.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/medical-clinics",
@@ -1518,7 +1518,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/med-spas",
   "status": 200,
-  "ms": 374,
+  "ms": 563,
   "title": "AI Receptionist &amp; Calling Agent for Med Spas | Patchbay",
   "description": "An AI voice agent for med spas and aesthetic clinics that answers inquiries, books consultations, and follows up on leads while staff are with clients.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/med-spas",
@@ -1560,7 +1560,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/chiropractors",
   "status": 200,
-  "ms": 550,
+  "ms": 612,
   "title": "AI Receptionist for Chiropractors | Patchbay",
   "description": "A voice agent for chiropractic offices that books new patients, handles reschedules, and answers common questions so the adjusting table stays the priority.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/chiropractors",
@@ -1602,7 +1602,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/physical-therapy",
   "status": 200,
-  "ms": 512,
+  "ms": 569,
   "title": "AI Receptionist for Physical Therapy Clinics | Patchbay",
   "description": "A voice agent for physical therapy clinics that books evaluations, handles referrals and reschedules, and chases cancelled visits. Built to your intake rules.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/physical-therapy",
@@ -1644,7 +1644,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/veterinarians",
   "status": 200,
-  "ms": 525,
+  "ms": 546,
   "title": "AI Receptionist for Veterinary Clinics | Patchbay",
   "description": "A voice agent for vet clinics that answers appointment and prescription calls, routes emergencies to your on-call rule, and handles after-hours callers.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/veterinarians",
@@ -1686,7 +1686,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/mental-health-practices",
   "status": 200,
-  "ms": 541,
+  "ms": 573,
   "title": "AI Receptionist for Therapy Practices | Patchbay",
   "description": "A careful voice agent for therapy and counseling practices that handles scheduling and intake logistics, and routes any crisis call to a human by rule.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/mental-health-practices",
@@ -1728,7 +1728,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/home-care-agencies",
   "status": 200,
-  "ms": 553,
+  "ms": 564,
   "title": "AI Receptionist for Home Care Agencies | Patchbay",
   "description": "A voice agent for home care and senior care agencies that answers family inquiries, takes caregiver call-outs, and routes urgent calls around the clock.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/home-care-agencies",
@@ -1770,7 +1770,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/plumbers",
   "status": 200,
-  "ms": 634,
+  "ms": 516,
   "title": "AI Receptionist for Plumbers | Calling Agent | Patchbay",
   "description": "An AI voice agent for plumbing companies that answers every call, tells emergencies from quotes, books jobs, and dispatches after hours. Built to your rules.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/plumbers",
@@ -1812,7 +1812,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/hvac",
   "status": 200,
-  "ms": 563,
+  "ms": 540,
   "title": "AI Receptionist for HVAC Companies | Patchbay",
   "description": "A voice agent for HVAC companies that answers heating and cooling calls during peak season, books service, and qualifies install leads. Built to your rules.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/hvac",
@@ -1854,7 +1854,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/electricians",
   "status": 200,
-  "ms": 580,
+  "ms": 559,
   "title": "AI Receptionist for Electricians | Patchbay",
   "description": "An AI receptionist for electrical contractors that answers calls on the job, flags safety emergencies, and books estimates and service visits.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/electricians",
@@ -1896,7 +1896,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/roofers",
   "status": 200,
-  "ms": 543,
+  "ms": 593,
   "title": "AI Receptionist &amp; Calling Agent for Roofers | Patchbay",
   "description": "An AI voice agent for roofing contractors that answers storm-season calls, qualifies inspection and replacement leads, and books estimates.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/roofers",
@@ -1938,7 +1938,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/pest-control",
   "status": 200,
-  "ms": 555,
+  "ms": 532,
   "title": "AI Receptionist for Pest Control Companies | Patchbay",
   "description": "A voice agent for pest control companies that answers infestation calls, identifies the pest, books treatments, and manages recurring-service renewals.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/pest-control",
@@ -1980,7 +1980,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/cleaning-services",
   "status": 200,
-  "ms": 537,
+  "ms": 534,
   "title": "AI Receptionist for Cleaning Companies | Patchbay",
   "description": "A voice agent for residential and commercial cleaning companies that quotes from your price list, books recurring cleans, and handles reschedules.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/cleaning-services",
@@ -2022,7 +2022,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/landscaping",
   "status": 200,
-  "ms": 555,
+  "ms": 649,
   "title": "AI Receptionist for Landscaping Companies | Patchbay",
   "description": "A voice agent for lawn care and landscaping companies that answers spring-rush calls, books estimates, and sets up recurring service.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/landscaping",
@@ -2064,7 +2064,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/solar-installers",
   "status": 200,
-  "ms": 528,
+  "ms": 550,
   "title": "AI Calling Agent for Solar Installers | Patchbay",
   "description": "An AI voice agent for solar installers that qualifies inbound and consented leads by ownership, roof, and bill, and books site assessments.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/solar-installers",
@@ -2106,7 +2106,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/movers",
   "status": 200,
-  "ms": 606,
+  "ms": 544,
   "title": "AI Receptionist for Moving Companies | Patchbay",
   "description": "A voice agent for moving companies that collects move details, gives estimate ranges from your rules, and books in-home surveys and move dates.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/movers",
@@ -2148,7 +2148,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/auto-repair",
   "status": 200,
-  "ms": 571,
+  "ms": 563,
   "title": "AI Receptionist for Auto Repair Shops | Patchbay",
   "description": "A voice agent for auto repair shops that answers service calls, books drop-offs, and handles status questions so service writers stay on the floor.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/auto-repair",
@@ -2190,7 +2190,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/law-firms",
   "status": 200,
-  "ms": 394,
+  "ms": 553,
   "title": "AI Receptionist for Law Firms | Intake Agent | Patchbay",
   "description": "An AI voice agent for law firms that answers every call, runs conflict-aware intake, and books consultations. It collects details and gives no legal advice.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/law-firms",
@@ -2232,7 +2232,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/personal-injury-lawyers",
   "status": 200,
-  "ms": 533,
+  "ms": 542,
   "title": "AI Intake Agent for Personal Injury Lawyers | Patchbay",
   "description": "A voice agent for personal injury firms that answers every call and screens cases at any hour, so no accident lead reaches voicemail. Intake only, no advice.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/personal-injury-lawyers",
@@ -2274,7 +2274,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/immigration-lawyers",
   "status": 200,
-  "ms": 553,
+  "ms": 558,
   "title": "AI Receptionist for Immigration Lawyers | Patchbay",
   "description": "A multilingual-ready voice agent for immigration firms that takes intake, books consultations, and answers status calls. Intake only, no legal advice.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/immigration-lawyers",
@@ -2316,7 +2316,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/accountants",
   "status": 200,
-  "ms": 539,
+  "ms": 572,
   "title": "AI Receptionist for Accountants &amp; CPAs | Patchbay",
   "description": "A voice agent for accounting and tax firms that handles tax-season call volume, books appointments, and collects document requests. No tax advice given.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/accountants",
@@ -2358,7 +2358,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/insurance-agencies",
   "status": 200,
-  "ms": 539,
+  "ms": 541,
   "title": "AI Receptionist for Insurance Agencies | Patchbay",
   "description": "A voice agent for insurance agencies that answers quote and service calls, collects quote details, and books calls with a licensed agent. No coverage advice.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/insurance-agencies",
@@ -2400,7 +2400,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/mortgage-brokers",
   "status": 200,
-  "ms": 607,
+  "ms": 552,
   "title": "AI Calling Agent for Mortgage Brokers | Patchbay",
   "description": "An AI voice agent for mortgage brokers and loan officers that answers inquiries, pre-qualifies by your criteria, and books a call with a licensed loan officer.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/mortgage-brokers",
@@ -2442,7 +2442,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/property-management",
   "status": 200,
-  "ms": 562,
+  "ms": 535,
   "title": "AI Receptionist for Property Management | Patchbay",
   "description": "A voice agent for property managers that handles tenant maintenance calls, leasing inquiries, and after-hours emergencies with a clear escalation path.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/property-management",
@@ -2484,7 +2484,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/car-dealerships",
   "status": 200,
-  "ms": 655,
+  "ms": 550,
   "title": "AI Calling Agent for Car Dealerships | Patchbay",
   "description": "An AI voice agent for dealerships that answers sales and service calls, follows up on internet leads quickly, and books test drives and service appointments.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/car-dealerships",
@@ -2526,7 +2526,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/restaurants",
   "status": 200,
-  "ms": 544,
+  "ms": 587,
   "title": "AI Phone Agent for Restaurants | Patchbay",
   "description": "An AI voice agent for restaurants that takes reservations and takeout orders, answers hours and menu questions, and keeps the line free during the rush.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/restaurants",
@@ -2568,7 +2568,7 @@
  {
   "url": "https://zaheenzuberi.com/ai-receptionist-for/salons",
   "status": 200,
-  "ms": 545,
+  "ms": 588,
   "title": "AI Receptionist for Salons &amp; Barbershops | Patchbay",
   "description": "A voice agent for salons and barbershops that books appointments, handles reschedules and walk-in questions, and answers while stylists have their hands full.",
   "canonical": "https://zaheenzuberi.com/ai-receptionist-for/salons",
@@ -2610,7 +2610,7 @@
  {
   "url": "https://zaheenzuberi.com/uae",
   "status": 200,
-  "ms": 532,
+  "ms": 609,
   "title": "AI Voice Agents &amp; Web Development for the UAE | Patchbay",
   "description": "AI receptionists, calling agents, websites, trading bots, and automation for businesses in Dubai and Abu Dhabi, built remotely from Islamabad, one hour off UAE time.",
   "canonical": "https://zaheenzuberi.com/uae",
@@ -2649,7 +2649,7 @@
  {
   "url": "https://zaheenzuberi.com/uae/dubai",
   "status": 200,
-  "ms": 613,
+  "ms": 537,
   "title": "AI Voice Agents &amp; Web Development for Dubai | Patchbay",
   "description": "AI receptionists, calling agents, websites, and trading bots for Dubai businesses, built remotely from Islamabad, one hour off UAE time.",
   "canonical": "https://zaheenzuberi.com/uae/dubai",
@@ -2690,7 +2690,7 @@
  {
   "url": "https://zaheenzuberi.com/uae/abu-dhabi",
   "status": 200,
-  "ms": 692,
+  "ms": 615,
   "title": "AI Voice Agents &amp; Web Development for Abu Dhabi | Patchbay",
   "description": "AI receptionists, calling agents, websites, and automation for Abu Dhabi businesses, built remotely from Islamabad.",
   "canonical": "https://zaheenzuberi.com/uae/abu-dhabi",
@@ -2731,7 +2731,7 @@
  {
   "url": "https://zaheenzuberi.com/missed-call-calculator",
   "status": 200,
-  "ms": 550,
+  "ms": 536,
   "title": "Missed Call Revenue Calculator | Patchbay",
   "description": "Free calculator: enter your monthly calls, how many go unanswered, your booking rate and job value to see what missed calls cost you each month.",
   "canonical": "https://zaheenzuberi.com/missed-call-calculator",
@@ -2773,7 +2773,7 @@
  {
   "url": "https://zaheenzuberi.com/trading-bots",
   "status": 200,
-  "ms": 512,
+  "ms": 575,
   "title": "Custom Trading Bot Development | Patchbay",
   "description": "Bespoke algorithmic trading bots for forex, crypto, stocks, and futures on MT4/MT5, Binance, Bybit, and Interactive Brokers, with a hard drawdown circuit breaker.",
   "canonical": "https://zaheenzuberi.com/trading-bots",
@@ -2816,7 +2816,7 @@
  {
   "url": "https://zaheenzuberi.com/international-clients",
   "status": 200,
-  "ms": 547,
+  "ms": 538,
   "title": "AI Automation &amp; Web Development for International Clients | Patchbay",
   "description": "Remote work with clients outside Pakistan, in the US, UK, Germany, and Austria. Calls, a shared project board, and a live preview link, whatever the time zone.",
   "canonical": "https://zaheenzuberi.com/international-clients",
@@ -2858,7 +2858,7 @@
  {
   "url": "https://zaheenzuberi.com/blog",
   "status": 200,
-  "ms": 567,
+  "ms": 586,
   "title": "Blog | Patchbay",
   "description": "Comparisons and explainers on AI automation, web development, and software, written from real builds rather than general advice.",
   "canonical": "https://zaheenzuberi.com/blog",
@@ -2897,7 +2897,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/ai-voice-agent-vs-answering-service",
   "status": 200,
-  "ms": 592,
+  "ms": 544,
   "title": "AI Voice Agent vs Answering Service | Comparison | Patchbay",
   "description": "A plain comparison of AI voice agents and traditional answering services: cost structure, hours, and what actually happens to a call in each one.",
   "canonical": "https://zaheenzuberi.com/blog/ai-voice-agent-vs-answering-service",
@@ -2936,7 +2936,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/n8n-vs-zapier-pakistan",
   "status": 200,
-  "ms": 555,
+  "ms": 529,
   "title": "n8n vs Zapier for Small Business | Pakistan | Patchbay",
   "description": "n8n and Zapier both automate workflows, but they fit different budgets and technical needs. A plain comparison for a small business deciding between them.",
   "canonical": "https://zaheenzuberi.com/blog/n8n-vs-zapier-pakistan",
@@ -2975,7 +2975,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/website-cost-pakistan-explained",
   "status": 200,
-  "ms": 525,
+  "ms": 550,
   "title": "Website Development Cost in Pakistan | What Drives It | Patchbay",
   "description": "Website cost in Pakistan depends on what the site has to do, not a fixed price list. A plain explanation of the factors that actually move the number.",
   "canonical": "https://zaheenzuberi.com/blog/website-cost-pakistan-explained",
@@ -3014,7 +3014,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/chatbot-development-cost-pakistan",
   "status": 200,
-  "ms": 610,
+  "ms": 616,
   "title": "Chatbot Development Cost in Pakistan | What Drives It | Patchbay",
   "description": "Chatbot development cost in Pakistan depends on what the bot actually has to do, not a fixed price list. A plain explanation of the factors that actually move the number.",
   "canonical": "https://zaheenzuberi.com/blog/chatbot-development-cost-pakistan",
@@ -3053,7 +3053,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/custom-software-vs-off-the-shelf-saas",
   "status": 200,
-  "ms": 574,
+  "ms": 524,
   "title": "Custom Software vs SaaS | Which Fits Your Business | Patchbay",
   "description": "Off-the-shelf SaaS and custom software both solve business problems, but they fit different situations. A plain comparison for a business deciding between them.",
   "canonical": "https://zaheenzuberi.com/blog/custom-software-vs-off-the-shelf-saas",
@@ -3092,7 +3092,7 @@
  {
   "url": "https://zaheenzuberi.com/blog/seo-results-tryvoicely-case-study",
   "status": 200,
-  "ms": 591,
+  "ms": 584,
   "title": "SEO Results Case Study | Real Search Console Data | Patchbay",
   "description": "A real SEO result, not a projection: Voicely&#x27;s own Google Search Console numbers, 8,280 clicks and 110,000 impressions from organic search, shown as they actually appear in the dashboard.",
   "canonical": "https://zaheenzuberi.com/blog/seo-results-tryvoicely-case-study",

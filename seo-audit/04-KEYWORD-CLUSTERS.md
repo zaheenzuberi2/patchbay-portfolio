@@ -15,3 +15,7 @@ No volume, difficulty or CPC data is available (no Keyword Planner, Ahrefs or Se
 | Marketing and social | /services/marketing-and-social | Lowest priority per positioning. |
 
 Cannibalisation check: no two sitemap pages share a title or description (crawl, 2026-12-17). Niche pages share a template but each targets a different vertical.
+
+## Update 2026-12-17: real 90-day Search Console data
+41 clicks, 1.64k impressions, CTR 2.5%, average position 20.9 (16 Sep to 15 Dec). Pakistan 35 clicks / 908 impressions; US 2/182; Australia 2/13; India 1/126; Saudi Arabia 1/9; UAE 0/62; Canada 0/48; UK 0/24. Top pages: / 19 clicks, /work/tryvoicely 7, /trading-bots 6, /work/ab-juris 2, /services/business-automation 2.
+Most impressions are client-brand queries (tryvoicely 93, ab juris 83, voicely studio 56, voicely text to speech 46). Buyer-intent queries are all tail: ai receptionist for car dealerships 15, website development price in pakistan 14, ai receptionist dubai 11, chat bot agency dubai 7, ai receptionist for roofing companies 6, scalable web development for pakistan's smes 6, ai voice agents for real estate 5, ai chatbot development pakistan 5, ecommerce website development cost in pakistan 5. A cluster of "website/ecommerce/app development cost in pakistan" queries (about 30 impressions combined) points at the existing /blog/website-cost-pakistan-explained and /services/web-development; "ai receptionist for roofing/solar/movers" queries confirm the existing niche pages. Volume, difficulty and CPC remain unavailable.

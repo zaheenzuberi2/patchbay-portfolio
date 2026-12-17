@@ -1,18 +1,62 @@
-keyword,cluster,intent,geography,volume,difficulty,cpc,current_position,impressions_28d_or_90d,target_url,source,date,confidence
-patchbay,brand,navigational,global,unavailable,unavailable,unavailable,top (26 clicks in 90d),high,/,Search Console (HANDOFF 51),2026-10-31,high
-ai receptionist for car dealerships,voice agents US,commercial,US,unavailable,unavailable,unavailable,84,2-14,/ai-receptionist-for/car-dealerships,Search Console (HANDOFF 51),2026-10-31,high
-ai receptionist dubai,voice agents UAE,commercial,UAE,unavailable,unavailable,unavailable,79,2-14,/uae/dubai,Search Console (HANDOFF 51),2026-10-31,high
-ai voice agents for real estate,voice agents vertical,commercial,US/PK,unavailable,unavailable,unavailable,36,2-14,/ai-voice-agent-real-estate,Search Console (HANDOFF 51),2026-10-31,high
-website development price in pakistan,web dev cost,commercial investigation,PK,unavailable,unavailable,unavailable,84,2-14,/blog/website-cost-pakistan-explained,Search Console (HANDOFF 51),2026-10-31,high
-ai chatbot development pakistan,chatbots,commercial,PK,unavailable,unavailable,unavailable,77,2-14,/services/ai-chatbots,Search Console (HANDOFF 51),2026-10-31,high
-chat bot agency dubai,chatbots UAE,commercial,UAE,unavailable,unavailable,unavailable,14-92,low,/uae/dubai,Search Console (HANDOFF 54),2026-11-14,medium
-custom call answering solutions uae,voice agents UAE,commercial,UAE,unavailable,unavailable,unavailable,14-92,low,/uae,Search Console (HANDOFF 54),2026-11-14,medium
-voicely urdu text to speech,client brand,navigational,global,unavailable,unavailable,unavailable,6,18,/work/tryvoicely,Search Console (HANDOFF 51),2026-10-31,high
-ai automation agency islamabad,automation local,commercial,Islamabad,unavailable,unavailable,unavailable,not measured,not measured,/services/business-automation,hypothesis from brief; competitors found (Aitex Solutions; Aiotagen; OctaTechno; Cvorix),2026-12-17,low
-ai voice agent development pakistan,voice agents PK,commercial,PK,unavailable,unavailable,unavailable,not measured,not measured,/services/ai-voice-agents,hypothesis; competitors GalvanAI; AleyaAI; The Botss,2026-12-17,low
-n8n automation services pakistan,automation tech,commercial,PK,unavailable,unavailable,unavailable,not measured,not measured,/blog/n8n-vs-zapier-pakistan,hypothesis; SERP is mostly Fiverr and Upwork gigs plus OctaTechno and noorflows,2026-12-17,low
-hire nextjs developer pakistan,web dev,transactional,PK,unavailable,unavailable,unavailable,not measured,not measured,/hire-nextjs-developer-pakistan,hypothesis,2026-12-17,low
-vapi retell developer,voice tech,commercial,global,unavailable,unavailable,unavailable,not measured,not measured,/services/ai-voice-agents,hypothesis; SERP is dominated by vendor docs and marketplace gigs,2026-12-17,low
-whatsapp chatbot developer,chatbots,commercial,PK/UAE,unavailable,unavailable,unavailable,not measured,not measured,/services/ai-chatbots,hypothesis,2026-12-17,low
-social media management agency islamabad,marketing,commercial,Islamabad,unavailable,unavailable,unavailable,not measured,not measured,/services/marketing-and-social,hypothesis,2026-12-17,low
-trading bot developer,trading bots,commercial,global,unavailable,unavailable,unavailable,not measured,not measured,/trading-bots,hypothesis (/trading-bots already earns clicks),2026-12-17,low
+keyword,cluster,clicks_90d,impressions_90d,target_url,volume,difficulty,cpc,source,date,confidence
+"ab juris",client brand,1,83,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely studio",client brand,1,56,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"web developer in islamabad",web development,1,5,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"tryvoicely",client brand,0,93,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely text to speech",client brand,0,46,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"marketing agency vs ai",agency comparison,0,29,/ai-agency-vs-traditional-marketing-agency,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"a juris",client brand,0,22,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"lex justitia",client brand,0,21,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"tryvoicely.com",client brand,0,19,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely urdu text to speech",client brand,0,16,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"patchbay",brand,0,16,/,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai receptionist for car dealerships",voice agents,0,15,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely tts",client brand,0,14,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website development price in pakistan",web development,0,14,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai design agency vs traditional agency",agency comparison,0,12,/ai-agency-vs-traditional-marketing-agency,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ad real estate",client brand,0,11,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai receptionist dubai",voice agents,0,11,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely",client brand,0,9,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"pakistani bot trading",trading bots,0,8,/trading-bots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"abjuris",client brand,0,8,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"chat bot agency dubai",chatbots,0,7,/services/ai-chatbots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai receptionist for roofing companies",voice agents,0,6,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"scalable web development for pakistan's smes",web development,0,6,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely urdu tts",client brand,0,5,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai voice agents for real estate",voice agents,0,5,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"custom call answering solutions uae",voice agents,0,5,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai call transcription dubai",voice agents,0,5,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"chatbot development services in pakistan",chatbots,0,5,/services/ai-chatbots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai chatbot development pakistan",chatbots,0,5,/services/ai-chatbots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ecommerce website development cost in pakistan",web development,0,5,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely ai text to speech",client brand,0,4,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai voice agent for real estate",voice agents,0,4,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"pakistani web developer",web development,0,4,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai vs marketing agency",agency comparison,0,4,/ai-agency-vs-traditional-marketing-agency,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"lex justicia",client brand,0,3,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"pakistan bot trading",trading bots,0,3,/trading-bots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"try voicely",client brand,0,3,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"وكيل صوتي بالذكاء الاصطناعي دبي",other,0,3,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"answering agent",voice agents,0,3,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website development cost in pakistan",web development,0,3,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website development price",web development,0,3,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai customer service for roofing companies",other,0,3,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai agency abu dhabi",other,0,3,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"custom trading bot development company associative.in",trading bots,0,2,/trading-bots,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voicely ai",client brand,0,2,/work/tryvoicely,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"a juris law firm",client brand,0,2,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"king justitia law office",client brand,0,2,/work/*,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"zahanat ai",other,0,2,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai call center for solar",voice agents,0,2,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voice ai agents uae",other,0,2,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website development rates in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website cost in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"web development price in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai customer service for roofers",other,0,2,,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai call answering for moving companies",voice agents,0,2,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"voice ai call handling for solar companies",voice agents,0,2,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai calling agent dubai",voice agents,0,2,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"app development cost in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ai voice agent dubai",voice agents,0,2,/ai-receptionist-for or /uae,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"website design price in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high
+"ecommerce website cost in pakistan",web development,0,2,/services/web-development,unavailable,unavailable,unavailable,Search Console domain property, 16 Sep to 15 Dec 2026,2026-12-17,high

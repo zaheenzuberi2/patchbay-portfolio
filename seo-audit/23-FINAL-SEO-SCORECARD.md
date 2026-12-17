@@ -9,7 +9,10 @@
 | Thin internal links to 3 niche pages | Implemented and verified (dentists links veterinarians) |
 | Regression protection | Implemented (seo-audit/scripts; not yet wired into CI) |
 | Title/description length on /work/* and a few pages | Deferred (they carry ranking terms; HANDOFF 54) |
-| Keyword volume, difficulty, CPC | Blocked by missing access |
+| Search Console baseline (90 days) | Implemented: 41 clicks, 1.64k impressions, position 20.9 (data/gsc-summary) |
+| Rich Results Test | Done: service page 9 valid; homepage 5 valid on retest (one transient invalid run, monitor) |
+| Bing Webmaster Tools | Requires owner action (sign-in) |
+| Keyword volume, difficulty, CPC | Blocked: needs paid tool or Ads account |
 | Backlinks and reviews | Requires owner action |
 | Google/Bing profile completion | Requires owner action |
 | Core Web Vitals field data | Blocked: not enough field data yet |
