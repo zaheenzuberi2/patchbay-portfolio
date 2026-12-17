@@ -60,7 +60,7 @@ export const healthcareNiches: VoiceNiche[] = [
         a: "Only patients who have agreed to be contacted. Outbound AI calls to consumers fall under US consent rules, so recall campaigns are built around a consented list and an easy opt-out, not a cold list.",
       },
     ],
-    related: ["medical-clinics", "med-spas", "chiropractors"],
+    related: ["medical-clinics", "med-spas", "veterinarians"],
   },
   {
     slug: "medical-clinics",
@@ -116,7 +116,7 @@ export const healthcareNiches: VoiceNiche[] = [
         a: "No compliance claim is made up front. Healthcare setups are scoped around protected health information and a vendor willing to sign a business associate agreement, and what that stack looks like is agreed with you before a build starts.",
       },
     ],
-    related: ["dentists", "physical-therapy", "mental-health-practices"],
+    related: ["dentists", "physical-therapy", "home-care-agencies"],
   },
   {
     slug: "med-spas",
@@ -284,7 +284,7 @@ export const healthcareNiches: VoiceNiche[] = [
         a: "It collects the carrier and plan details and passes them on. Verifying benefits stays with your team unless your software allows an automated check.",
       },
     ],
-    related: ["chiropractors", "medical-clinics", "dentists"],
+    related: ["chiropractors", "medical-clinics", "home-care-agencies"],
   },
   {
     slug: "veterinarians",

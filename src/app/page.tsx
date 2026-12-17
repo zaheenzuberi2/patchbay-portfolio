@@ -16,9 +16,12 @@ import { Faq, FaqSchema } from "@/components/Faq";
 import { homeFaqs } from "@/lib/home-faqs";
 import { totalFaqCount } from "@/lib/all-faqs";
 
-// Projects are admin-editable at runtime, so the homepage must render fresh
-// on every request rather than being baked into a static page at build time.
-export const dynamic = "force-dynamic";
+// Projects and reviews are admin-editable at runtime. The page is cached for
+// five minutes (ISR) so crawlers and visitors get an edge-cached response
+// instead of a database round trip on every hit (homepage TTFB was 0.7 to
+// 2.3s as force-dynamic). The admin project and review routes call
+// revalidatePath("/", "layout"), so an edit still shows up immediately.
+export const revalidate = 300;
 
 export default function Home() {
   return (

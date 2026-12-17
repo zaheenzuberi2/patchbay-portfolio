@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { getDb } from "@/lib/db";
 import { getSession } from "@/lib/auth";
 
@@ -55,6 +56,7 @@ export async function PATCH(
     WHERE id = ${Number(id)}
   `;
 
+  revalidatePath("/", "layout");
   return NextResponse.json({ ok: true });
 }
 
@@ -71,5 +73,6 @@ export async function DELETE(
   const sql = await getDb();
   await sql`DELETE FROM projects WHERE id = ${Number(id)}`;
 
+  revalidatePath("/", "layout");
   return NextResponse.json({ ok: true });
 }

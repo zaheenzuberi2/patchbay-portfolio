@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { getDb, listProjects } from "@/lib/db";
 import { getSession } from "@/lib/auth";
 
@@ -63,5 +64,6 @@ export async function POST(request: NextRequest) {
     RETURNING id
   `) as { id: number }[];
 
+  revalidatePath("/", "layout");
   return NextResponse.json({ ok: true, id: inserted[0]?.id });
 }

@@ -282,7 +282,7 @@ export const professionalNiches: VoiceNiche[] = [
         a: "It records the basics and gives the caller the claims route you set, such as the carrier's claims line, alerting your team if you want that.",
       },
     ],
-    related: ["mortgage-brokers", "accountants", "car-dealerships"],
+    related: ["mortgage-brokers", "auto-repair", "car-dealerships"],
   },
   {
     slug: "mortgage-brokers",
