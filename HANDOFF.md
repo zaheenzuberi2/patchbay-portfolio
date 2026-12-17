@@ -2594,3 +2594,6 @@ production (localhost observed paint is 355 to 650 ms but simulates 3+ s), so
 judge LCP on the live site. `next build` here logs "could not load reviews
 ... Aborted()" from PGlite during static generation; that is the local
 database, not the code.
+
+
+SEO pass 2026-12-17 (section 59): see seo-audit/. Homepage is ISR 5 min (admin routes revalidate). IndexNow ping sent for the homepage and four niche pages (HTTP 200). Rich Results Test: service page valid, homepage valid on retest after one transient invalid run. GBP hours decided 24/7 (Sunday still says Closed until the zaheenzuberi2 account is signed in on Chrome). Bing Webmaster reported done by Zaheen.
